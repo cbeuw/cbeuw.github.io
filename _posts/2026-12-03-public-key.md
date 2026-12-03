@@ -1,6 +1,6 @@
 ---
 layout: post
-title: GitHub should stop publishing everyone's public keys (and support PQC)
+title: Stop publishing your elliptic curve public keys on GitHub
 ---
 
 256-bit elliptic curves are likely broken by AI[^1][^2], meaning it possibly found an efficient discrete logarithm algorithm that allows someone to recover the private key from a public key. Where can they get public keys? I'd scrape everyone's SSH keys off `https://github.com/[user].keys`. People often use the same key everywhere, so this will let me SSH into their (own or work's) public-facing machines.
